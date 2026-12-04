@@ -1,5 +1,5 @@
 <p align="center">
-  <a><img src="./assets/hero.svg" width="100%" alt="Parth Patel — I build mobile apps people actually use. Android, Android TV, Flutter, Edge-AI." /></a>
+  <picture><img src="./assets/hero.svg" width="100%" alt="Parth Patel — I build mobile apps people actually use. Android, Android TV, Flutter, Edge-AI." /></picture>
 </p>
 
 <p align="center">
@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a><img src="./assets/stats.svg" width="100%" alt="4+ years shipping, 10+ apps on the stores, 110K+ users reached, 5.0 star Spotiz rating" /></a>
+  <picture><img src="./assets/stats.svg" width="100%" alt="4+ years shipping, 10+ apps on the stores, 110K+ users reached, 5.0 star Spotiz rating" /></picture>
 </p>
 
 <p align="center">
-  <a><img src="./assets/h-work.svg" width="100%" alt="Selected work" /></a>
+  <picture><img src="./assets/h-work.svg" width="100%" alt="Selected work" /></picture>
 </p>
 
 <p align="center">
@@ -27,19 +27,19 @@
 </p>
 
 <p align="center">
-  <a><img src="./assets/h-journey.svg" width="100%" alt="Journey" /></a>
+  <picture><img src="./assets/h-journey.svg" width="100%" alt="Journey" /></picture>
 </p>
 
 <p align="center">
-  <a><img src="./assets/journey.svg" width="100%" alt="2017 Silver Oak College, 2022 Zonic Digital, 2022 GateTouch, today" /></a>
+  <picture><img src="./assets/journey.svg" width="100%" alt="2017 Silver Oak College, 2022 Zonic Digital, 2022 GateTouch, today" /></picture>
 </p>
 
 <p align="center">
-  <a><img src="./assets/h-toolbox.svg" width="100%" alt="Toolbox" /></a>
+  <picture><img src="./assets/h-toolbox.svg" width="100%" alt="Toolbox" /></picture>
 </p>
 
 <p align="center">
-  <a><img src="./assets/toolbox.svg" width="100%" alt="Kotlin, Flutter, Android TV, BLoC, Room, Retrofit, ML Kit, TFLite, Google Maps, Mapbox, Stripe" /></a>
+  <picture><img src="./assets/toolbox.svg" width="100%" alt="Kotlin, Flutter, Android TV, BLoC, Room, Retrofit, ML Kit, TFLite, Google Maps, Mapbox, Stripe" /></picture>
 </p>
 
 <p align="center">
