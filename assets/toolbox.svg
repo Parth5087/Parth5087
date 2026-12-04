@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="146" viewBox="0 0 900 146" fill="none">
+<defs><style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
+.bl{animation:bl 1.8s ease-in-out infinite}
+</style>
+<pattern id="dg" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".75" fill="#fff" fill-opacity=".06"/></pattern>
+<linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".14"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff3347"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient>
+<linearGradient id="white" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="144" rx="24" fill="#0e0e14"/>
+<rect x="1" y="1" width="898" height="144" rx="24" fill="url(#dg)"/>
+<rect x="1" y="1" width="898" height="144" rx="24" fill="url(#gloss)"/>
+<rect x="1.75" y="1.75" width="896.5" height="142.5" rx="23.25" stroke="url(#gb)" stroke-width="1.5"/>
+<g transform="translate(26, 28)" class="m" font-size="11.5" font-weight="600">
+  <rect x="0" y="0" width="110" height="36" rx="12" fill="#15151d" stroke="#3aa0ff" stroke-opacity=".35"/><text x="55" y="22" text-anchor="middle" fill="#3aa0ff">Flutter</text>
+  <rect x="122" y="0" width="110" height="36" rx="12" fill="#15151d" stroke="#8b7bff" stroke-opacity=".35"/><text x="177" y="22" text-anchor="middle" fill="#8b7bff">Kotlin</text>
+  <rect x="244" y="0" width="124" height="36" rx="12" fill="#15151d" stroke="#0099f5" stroke-opacity=".35"/><text x="306" y="22" text-anchor="middle" fill="#0099f5">Android TV</text>
+  <rect x="380" y="0" width="120" height="36" rx="12" fill="#15151d" stroke="#fff" stroke-opacity=".12"/><text x="440" y="22" text-anchor="middle" fill="#f5f5f7">BLoC / GetX</text>
+  <rect x="512" y="0" width="106" height="36" rx="12" fill="#15151d" stroke="#fff" stroke-opacity=".12"/><text x="565" y="22" text-anchor="middle" fill="#f5f5f7">Room DB</text>
+  <rect x="630" y="0" width="106" height="36" rx="12" fill="#15151d" stroke="#fff" stroke-opacity=".12"/><text x="683" y="22" text-anchor="middle" fill="#f5f5f7">Retrofit</text>
+  <rect x="748" y="0" width="100" height="36" rx="12" fill="#15151d" stroke="#58b6cb" stroke-opacity=".35"/><text x="798" y="22" text-anchor="middle" fill="#58b6cb">ML Kit</text>
+
+  <rect x="0" y="50" width="110" height="36" rx="12" fill="#15151d" stroke="#ff8a3d" stroke-opacity=".35"/><text x="55" y="72" text-anchor="middle" fill="#ff8a3d">TFLite</text>
+  <rect x="122" y="50" width="136" height="36" rx="12" fill="#15151d" stroke="#fff" stroke-opacity=".12"/><text x="190" y="72" text-anchor="middle" fill="#f5f5f7">Google Maps</text>
+  <rect x="270" y="50" width="110" height="36" rx="12" fill="#15151d" stroke="#fff" stroke-opacity=".12"/><text x="325" y="72" text-anchor="middle" fill="#f5f5f7">Mapbox</text>
+  <rect x="392" y="50" width="110" height="36" rx="12" fill="#15151d" stroke="#fbbf24" stroke-opacity=".35"/><text x="447" y="72" text-anchor="middle" fill="#fbbf24">Firebase</text>
+  <rect x="514" y="50" width="110" height="36" rx="12" fill="#15151d" stroke="#22c55e" stroke-opacity=".35"/><text x="569" y="72" text-anchor="middle" fill="#22c55e">Stripe</text>
+  <rect x="636" y="50" width="106" height="36" rx="12" fill="#15151d" stroke="#fff" stroke-opacity=".12"/><text x="689" y="72" text-anchor="middle" fill="#f5f5f7">Socket.IO</text>
+  <rect x="754" y="50" width="94" height="36" rx="12" fill="#15151d" stroke="#fff" stroke-opacity=".12"/><text x="801" y="72" text-anchor="middle" fill="#f5f5f7">IAP</text>
+</g>
+</svg>
