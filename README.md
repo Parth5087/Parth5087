@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://parth5087.github.io/"><img src="./assets/hero.svg" width="100%" alt="Parth Patel — I build mobile apps people actually use. Android, Android TV, Flutter, Edge-AI." /></a>
+  <a><img src="./assets/hero.svg" width="100%" alt="Parth Patel — I build mobile apps people actually use. Android, Android TV, Flutter, Edge-AI." /></a>
 </p>
 
 <p align="center">
@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stats.svg" width="100%" alt="4+ years shipping, 10+ apps on the stores, 110K+ users reached, 5.0 star Spotiz rating" />
+  <a><img src="./assets/stats.svg" width="100%" alt="4+ years shipping, 10+ apps on the stores, 110K+ users reached, 5.0 star Spotiz rating" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/h-work.svg" width="100%" alt="Selected work" />
+  <a><img src="./assets/h-work.svg" width="100%" alt="Selected work" /></a>
 </p>
 
 <p align="center">
@@ -27,19 +27,19 @@
 </p>
 
 <p align="center">
-  <img src="./assets/h-journey.svg" width="100%" alt="Journey" />
+  <a><img src="./assets/h-journey.svg" width="100%" alt="Journey" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/journey.svg" width="100%" alt="2017 Silver Oak College, 2022 Zonic Digital, 2022 GateTouch, today" />
+  <a><img src="./assets/journey.svg" width="100%" alt="2017 Silver Oak College, 2022 Zonic Digital, 2022 GateTouch, today" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/h-toolbox.svg" width="100%" alt="Toolbox" />
+  <a><img src="./assets/h-toolbox.svg" width="100%" alt="Toolbox" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/toolbox.svg" width="100%" alt="Kotlin, Flutter, Android TV, BLoC, Room, Retrofit, ML Kit, TFLite, Google Maps, Mapbox, Stripe" />
+  <a><img src="./assets/toolbox.svg" width="100%" alt="Kotlin, Flutter, Android TV, BLoC, Room, Retrofit, ML Kit, TFLite, Google Maps, Mapbox, Stripe" /></a>
 </p>
 
 <p align="center">
